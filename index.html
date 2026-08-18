@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ar.imports</title>
+        <body>
+            <H2>LOJA AR.IMPORTS</H2>
+        </body>
+    </head>
+</html>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header></header>
+    <main>
+        <h1>
+           
+            <strong>
+            </strong></h1>
+            <p>Olá! Sou Arhur, desenvolvedor
+    </main>
+    <footer></footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaTech</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #09090f, #17172b);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #7c5cff;
+        }
+
+        nav button {
+            width: auto;
+            display: inline-block;
+            margin-left: 8px;
+            padding: 10px 18px;
+            background: transparent;
+            border: 1px solid #444;
+        }
+
+        nav button:hover {
+            background: #7c5cff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px 60px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #7c5cff;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 14px 25px;
+            border: none;
+            border-radius: 10px;
+            background: #7c5cff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            background: #6847ff;
+            box-shadow: 0 10px 25px #7c5cff55;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 30px 8%;
+        }
+
+        .card {
+            width: 250px;
+            padding: 30px;
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 18px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #7c5cff;
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+
+        .resultado {
+            text-align: center;
+            margin: 40px;
+            min-height: 30px;
+            color: #9f8cff;
+            font-size: 20px;
+        }
+
+        .contador {
+            font-size: 40px;
+            color: white;
+            margin: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.7);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: #1b1b2b;
+            padding: 35px;
+            border-radius: 18px;
+            text-align: center;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 15px;
+        }
+
+        .fechar {
+            margin-top: 20px;
+            background: #e74c3c;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NovaTech</div>
+
+    <nav>
+        <button onclick="inicio()">Início</button>
+        <button onclick="sobre()">Sobre</button>
+        <button onclick="contato()">Contato</button>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Bem-vindo ao <span>NovaTech</span></h1>
+
+    <p>
+        Um projeto HTML moderno com botões interativos.
+    </p>
+
+    <button onclick="mostrarAviso()">
+        🚀 Começar
+    </button>
+
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h2>⚡ Ação</h2>
+        <p>Execute uma ação clicando no botão.</p>
+
+        <button onclick="acao()">
+            Executar
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>🔢 Contador</h2>
+        <p>Clique quantas vezes quiser.</p>
+
+        <div class="contador" id="contador">0</div>
+
+        <button onclick="aumentar()">
+            +1
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>🎨 Tema</h2>
+        <p>Troque o visual da página.</p>
+
+        <button onclick="trocarTema()">
+            Trocar tema
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>📨 Contato</h2>
+        <p>Abra uma janela de contato.</p>
+
+        <button onclick="abrirModal()">
+            Abrir
+        </button>
+    </div>
+
+</section>
+
+<div class="resultado" id="resultado">
+    Clique em algum botão para testar!
+</div>
+
+<footer>
+    © 2026 NovaTech
+</footer>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <h2>📨 Entre em contato</h2>
+
+        <p>
+            contato@novatech.com
+        </p>
+
+        <br>
+
+        <button onclick="enviarMensagem()">
+            Enviar mensagem
+        </button>
+
+        <br>
+
+        <button class="fechar" onclick="fecharModal()">
+            Fechar
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+    let numero = 0;
+    let temaEscuro = true;
+
+    function inicio() {
+
+        document.getElementById("resultado").innerText =
+            "🏠 Você está na página inicial!";
+
+    }
+
+    function sobre() {
+
+        document.getElementById("resultado").innerText =
+            "💡 O NovaTech é um projeto criado com HTML, CSS e JavaScript.";
+
+    }
+
+    function contato() {
+
+        abrirModal();
+
+    }
+
+    function mostrarAviso() {
+
+        document.getElementById("resultado").innerText =
+            "🚀 Você clicou em Começar!";
+
+    }
+
+    function acao() {
+
+        document.getElementById("resultado").innerText =
+            "✅ Ação executada com sucesso!";
+
+    }
+
+    function aumentar() {
+
+        numero++;
+
+        document.getElementById("contador").innerText =
+            numero;
+
+    }
+
+    function trocarTema() {
+
+        if (temaEscuro) {
+
+            document.body.style.background =
+                "linear-gradient(135deg, #e8e8ff, #ffffff)";
+
+            document.body.style.color = "#111";
+
+            temaEscuro = false;
+
+            document.getElementById("resultado").innerText =
+                "☀️ Tema claro ativado!";
+
+        } else {
+
+            document.body.style.background =
+                "linear-gradient(135deg, #09090f, #17172b)";
+
+            document.body.style.color = "white";
+
+            temaEscuro = true;
+
+            document.getElementById("resultado").innerText =
+                "🌙 Tema escuro ativado!";
+
+        }
+
+    }
+
+    function abrirModal() {
+
+        document.getElementById("modal").style.display =
+            "flex";
+
+    }
+
+    function fecharModal() {
+
+        document.getElementById("modal").style.display =
+            "none";
+
+    }
+
+    function enviarMensagem() {
+
+        document.getElementById("resultado").innerText =
+            "📨 Mensagem enviada com sucesso!";
+
+        fecharModal();
+
+    }
+
+</script>
+
+</body>
+</html>
